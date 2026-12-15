@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
@@ -936,7 +936,7 @@
         }
 
         // =====================================================================
-        // BẪY VI PHẠM RỜI PHÒNG / CHUYỂN TAB (ÁP DỤNG TỪ TRẠNG THÁI CHỜ -> ĐANG THI -> CHỜ HẾT GIỜ)
+        // BẪY VI PHẠM RỜI PHÒNG (BỎ visibilitychange ĐỂ TRÁNH LỖI KHI TẮT MÀN HÌNH / MÀN HÌNH TỰ TẮT)
         // =====================================================================
         let lastViolationTime = 0;
 
@@ -987,12 +987,6 @@
                 }
             });
         }
-
-        document.addEventListener('visibilitychange', function() {
-            if (document.hidden) {
-                baoCaoViPham('Chuyển tab hoặc ẩn trình duyệt');
-            }
-        });
 
         window.addEventListener('pagehide', function() {
             baoCaoViPham('Thoát trình duyệt');
